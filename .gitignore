@@ -1,0 +1,30 @@
+# Visual Studio / C++
+.vs/
+x64/
+x86/
+Debug/
+Release/
+.ipch/
+
+# Build outputs
+*.exe
+*.dll
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.tlog
+*.lastbuildstate
+*.recipe
+
+# User-specific files
+*.user
+*.suo
+*.aps
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
